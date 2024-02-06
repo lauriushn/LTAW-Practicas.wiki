@@ -9,10 +9,10 @@
 |---------|
 |  Grado de *Ingeniería de Sistemas Audiovisuales y Multimedia* |   
 |  **URJC** |
-|  Python [Nivel Medio] |
-|  HTML [Nivel Medio] |
+|  Python [*Nivel Medio*] |
+|  HTML [*Nivel Medio*] |
 |  CSS  |
-|  JavaScript [Nivel Medio]  |
+|  JavaScript [*Nivel Medio*]  |
 |  Instagram: [Mi perfil](https://www.instagram.com/laurius_hn/)  |
 
 ## Equipo para las prácticas
