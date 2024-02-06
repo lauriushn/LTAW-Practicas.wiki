@@ -1,7 +1,10 @@
-# Bienvenido a mi Wiki de LTAW
+# Bienvenido a mi wiki de **LTAW**
+Crea la wiki asociada a tu repositorio LTAW-Practicas. La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
 
-Aquí voy a documentar mis prácticas de la asignatura de **LTAW**
-
-**NOTA**: Como especificación, las imágenes deben estar subidas a mi respositorio de prácticas.
-
-![](https://github.com/lauriushn/LTAW-Practicas/blob/main/P0/Logo-urjc.png?raw=true)
+    Portada o cabecera general (para saber en qué lugar de la wiki estamos)
+    Índice de contenido: Enlaces a las diferentes secciones de la página principal
+    Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
+    Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
+    Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
+    Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
+    Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
