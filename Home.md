@@ -3,7 +3,7 @@
 ## Contenidos
 [CV sobre mí](#CV sobre mí)
 
-# CV sobre mí
+## CV sobre mí
 
 |   Laura Hernández Niella      | 
 |---------|
