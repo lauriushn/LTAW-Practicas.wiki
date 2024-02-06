@@ -8,12 +8,14 @@
 |   Laura Hernández Niella      | 
 |---------|
 |  Grado de *Ingeniería de Sistemas Audiovisuales y Multimedia* |   
-|  **URJC**  ![](https://github.com/lauriushn/LTAW-Practicas/blob/main/P0/Logo-urjc.png?raw=true)|
+|  **URJC** |
 |  Python [*Nivel Medio*] |
 |  HTML [*Nivel Medio*] |
 |  CSS  |
 |  JavaScript [*Nivel Medio*]  |
 |  Instagram: [Mi perfil](https://www.instagram.com/laurius_hn/)  |
+
+![](https://github.com/lauriushn/LTAW-Practicas/blob/main/P0/Logo-urjc.png?raw=true)
 
 ## Equipo para las prácticas
 * Laboratorios de la URJC
