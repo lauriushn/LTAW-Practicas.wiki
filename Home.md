@@ -24,10 +24,13 @@
 * Linux
 * Pantalla, CPU, GPU, Teclado, Ratón...
 
+## Enlaces
+* [Contenidos de LTAW](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki)
 
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
-* Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
-* Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
+## Licencia
+
+![](https://github.com/lauriushn/LTAW-Practicas/blob/main/P0/attribution-share-alike-creative-commons-license.png?raw=true)
+
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
 La wiki se hará usando Markdown. La página principal deberá incluir los siguientes elementos de Markdown:
