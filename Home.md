@@ -2,7 +2,9 @@
 
 ## Contenidos
 * [CV sobre mí](#cv-sobre-mí)
-* [Equipo para las prácticas]()
+* [Equipo para las prácticas](#equipo-para-las-prácticas)
+* [Enlaces](#enlaces)
+* [Licencias](#licencias)
 
 ## CV sobre mí
 
@@ -27,7 +29,7 @@
 ## Enlaces
 * [Contenidos de LTAW](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki)
 
-## Licencia
+## Licencias
 
 ![](https://github.com/lauriushn/LTAW-Practicas/blob/main/P0/attribution-share-alike-creative-commons-license.png?raw=true)
 
