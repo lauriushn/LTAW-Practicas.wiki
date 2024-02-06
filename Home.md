@@ -12,6 +12,9 @@
 * Matriculada en la asignatura de Laboratorio de Tecnologías Audiovisuales en la Web.
 
 * **Python** [Nivel Medio]
+
+* Instagram: ![](https://www.instagram.com/laurius_hn/)
+
 ![](https://github.com/lauriushn/LTAW-Practicas/blob/main/P0/Logo-urjc.png?raw=true)
 
 
