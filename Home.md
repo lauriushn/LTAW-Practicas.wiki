@@ -1,7 +1,8 @@
 # Mi Wiki de LTAW 2023-2024
 
 ## Contenidos
-[CV sobre mí](#CV sobre mí)
+* [CV sobre mí](#cv-sobre-mí)
+* [Equipo para las prácticas]()
 
 ## CV sobre mí
 
