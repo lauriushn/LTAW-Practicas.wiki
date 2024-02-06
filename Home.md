@@ -13,7 +13,7 @@
 
 * **Python** [Nivel Medio]
 
-* Instagram: ![](https://www.instagram.com/laurius_hn/)
+* Instagram: [Instagram](https://www.instagram.com/laurius_hn/)
 
 ![](https://github.com/lauriushn/LTAW-Practicas/blob/main/P0/Logo-urjc.png?raw=true)
 
