@@ -2,7 +2,6 @@ Situar aquí el enlace de la página principal
 
 ### Documentación
 
-* Práctica 0
 * Práctica 1
 * Práctica 2
 * Práctica 3
