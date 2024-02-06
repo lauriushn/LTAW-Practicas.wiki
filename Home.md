@@ -15,20 +15,6 @@
 |  JavaScript [Nivel Medio]  |
 |  Instagram: [Mi perfil](https://www.instagram.com/laurius_hn/)  |
 
-
-* Laura Hernández Niella. 
-
-* Alumna del *Grado de Ingeniería de Sistemas Audiovisuales y Multimedia*, **URJC**.
-
-* Matriculada en la asignatura de Laboratorio de Tecnologías Audiovisuales en la Web.
-
-* **Python** [Nivel Medio]
-
-* Instagram: [Mi perfil](https://www.instagram.com/laurius_hn/)
-
-![](https://github.com/lauriushn/LTAW-Practicas/blob/main/P0/Logo-urjc.png?raw=true)
-
-
 ## Equipo para las prácticas
 * Laboratorios de la URJC
 * Acceso VNC URJC
