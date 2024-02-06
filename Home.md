@@ -4,14 +4,15 @@
 * Índice de contenido: Enlaces a las diferentes secciones de la página principal
 
 ## CV sobre mí
-* Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales.
 
 * Laura Hernández Niella. 
 
-* Alumna del Grado de Ingeniería de Sistemas Audiovisuales y Multimedia.
+* Alumna del *Grado de Ingeniería de Sistemas Audiovisuales y Multimedia*, **URJC**.
 
 * Matriculada en la asignatura de Laboratorio de Tecnologías Audiovisuales en la Web.
 
+* **Python** [Nivel Medio]
+![](https://github.com/lauriushn/LTAW-Practicas/blob/main/P0/Logo-urjc.png?raw=true)
 
 
 
