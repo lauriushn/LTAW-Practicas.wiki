@@ -13,6 +13,7 @@
 |  HTML [Nivel Medio] |
 |  CSS  |
 |  JavaScript [Nivel Medio]  |
+|  Instagram: [Mi perfil](https://www.instagram.com/laurius_hn/)  |
 
 
 * Laura Hernández Niella. 
