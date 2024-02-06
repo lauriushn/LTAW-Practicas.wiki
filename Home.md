@@ -18,7 +18,11 @@
 ![](https://github.com/lauriushn/LTAW-Practicas/blob/main/P0/Logo-urjc.png?raw=true)
 
 
-
+## Equipo para las prácticas
+* Laboratorios de la URJC
+* Acceso VNC URJC
+* Linux
+* Pantalla, CPU, GPU, Teclado, Ratón...
 
 
 * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
