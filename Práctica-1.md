@@ -7,9 +7,18 @@
 * Autor
 * Licencias
 
-## DOCUMENTACIÓN TÉCNICA
-### Servidor Web
+# DOCUMENTACIÓN TÉCNICA
+## Servidor Web
 info
 
-### Front-End
+## Front-End
+info
+
+## Mejoras
+info
+
+## Autor
+Laura Hernández Niella
+
+## Licencias
 info
