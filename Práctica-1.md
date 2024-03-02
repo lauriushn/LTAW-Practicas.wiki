@@ -24,4 +24,5 @@ info
 Laura Hernández Niella
 
 # LICENCIAS
-info
+
+![](https://github.com/lauriushn/LTAW-Practicas/blob/main/P0/attribution-share-alike-creative-commons-license.png?raw=true)
