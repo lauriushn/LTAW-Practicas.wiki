@@ -14,11 +14,14 @@ info
 ## Front-End
 info
 
-## Mejoras
+# MANUAL DE USUARIO
 info
 
-## Autor
+# MEJORAS
+info
+
+# AUTOR
 Laura Hernández Niella
 
-## Licencias
+# LICENCIAS
 info
