@@ -1,5 +1,5 @@
 # INDICE
-* [Documentación técnica](#DOCUMENTACIÓN TÉCNICA)
+* [Documentación técnica](#documentación-técnica)
   * Servidor Web
   * Front-End
 * Manual de usuario
