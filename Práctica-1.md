@@ -1,7 +1,7 @@
 # INDICE
 * [Documentación técnica](#documentación-técnica)
-  * Servidor Web
-  * Front-End
+  * [Servidor Web](#servidor-web)
+  * Front-End(#front-end)
 * Manual de usuario
 * Mejoras
 * Autor
