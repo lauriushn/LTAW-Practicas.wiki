@@ -2,10 +2,10 @@
 * [Documentación técnica](#documentación-técnica)
   * [Servidor Web](#servidor-web)
   * [Front-End](#front-end)
-* Manual de usuario
-* Mejoras
-* Autor
-* Licencias
+* [Manual de usuario](#manual-de-usuario)
+* [Mejoras](#mejoras)
+* [Autor](#autor)
+* [Licencias](#licencias)
 
 # DOCUMENTACIÓN TÉCNICA
 ## Servidor Web
