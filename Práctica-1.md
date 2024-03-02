@@ -1,3 +1,15 @@
 # INDICE
 * Documentación técnica
-  * Servidor web
+  * Servidor Web
+  * Front-End
+* Manual de usuario
+* Mejoras
+* Autor
+* Licencias
+
+## DOCUMENTACIÓN TÉCNICA
+### Servidor Web
+info
+
+### Front-End
+info
