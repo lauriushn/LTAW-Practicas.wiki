@@ -26,7 +26,8 @@ Hemos creado para nuestro Navegador web, una tienda de zapatillas deportivas, ll
 
 Dentro de nuestra tienda online podemos elegir entre distintos productos, cada uno con su página correspondiente (p.ej: "*producto1.html*", "*producto1.css*" y "*producto1.js*").
 
-Si accedemos a la página de cada producto, veremos que tenemos disponibles distintos modelos (colores) además de una descripción del producto, disponibilidad de tallas y el precio correspondiente.
+Si accedemos a la página de cada producto, veremos que tenemos disponibles distintos modelos (colores) además de una descripción del producto, disponibilidad de tallas y el precio correspondiente, demás de la opción de poder volver a nuestra página principal.
+
 
 # MANUAL DE USUARIO
 info
