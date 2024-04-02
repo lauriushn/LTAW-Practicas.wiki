@@ -33,7 +33,7 @@ Si accedemos a la página de cada producto, veremos que tenemos disponibles dist
 info
 
 # MEJORAS
-info
+Como mejoras para esta práctica hemos añadido estilo ("css") tanto a nuestra página principal como a cada página de cada producto. Además de que le hemos dado algo de dinamismo a las páginas específicas de cada producto añadiendo fichero de javascript para cada uno de los tres, permitiendo que se amplien las imágenes de los distintos modelos al seleccionarlas.
 
 # AUTOR
 Laura Hernández Niella
