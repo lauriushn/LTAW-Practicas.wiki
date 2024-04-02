@@ -23,7 +23,9 @@ En cuanto a la estructura de nuestro servidor web:
 
 ## Front-End
 Hemos creado para nuestro Navegador web, una tienda de zapatillas deportivas, llamada **Sneaker Heaven**. Se corresponde al archivo denominado "*index.html*". Nuestra página cuenta de un fichero externo "*index.css*" que es el que aporta estilo a nuestra página principal de la tienda. 
+
 Dentro de nuestra tienda online podemos elegir entre distintos productos, cada uno con su página correspondiente (p.ej: "*producto1.html*", "*producto1.css*" y "*producto1.js*").
+
 Si accedemos a la página de cada producto, veremos que tenemos disponibles distintos modelos (colores) además de una descripción del producto, disponibilidad de tallas y el precio correspondiente.
 
 # MANUAL DE USUARIO
