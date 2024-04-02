@@ -9,7 +9,7 @@
 
 # DOCUMENTACIÓN TÉCNICA
 ## Servidor Web
-info
+Para la realización de nuestro servidor web, hemos utilizado nodejs. Nuestro servidor es "*tienda.js*".
 
 ## Front-End
 info
