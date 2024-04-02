@@ -1,4 +1,5 @@
 # Mi Wiki de LTAW 2023-2024
+![](https://github.com/lauriushn/LTAW-Practicas/blob/main/P0/server.png)
 
 ## Contenidos
 * [CV sobre mí](#cv-sobre-mí)
