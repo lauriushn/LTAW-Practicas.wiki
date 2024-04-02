@@ -48,7 +48,10 @@ Los pasos a seguir para poder conectarse a nuestra tienda online y poder navegar
 
 
 # MEJORAS
-Como mejoras para esta práctica hemos añadido estilo ("css") tanto a nuestra página principal como a cada página de cada producto. Además de que le hemos dado algo de dinamismo a las páginas específicas de cada producto añadiendo fichero de javascript para cada uno de los tres, permitiendo que se amplien las imágenes de los distintos modelos al seleccionarlas. Además he añadido un selector de tallas para cada producto.
+Como mejoras para esta práctica:
+   * He añadido estilo ("css") tanto a nuestra página principal como a cada página de cada producto.       
+   * He dado algo de dinamismo a las páginas específicas de cada producto añadiendo un fichero de javascript para cada uno de los tres, permitiendo que se amplien las imágenes de los distintos modelos al seleccionarlas. 
+   * He añadido un selector de tallas para cada producto.
 
 # AUTOR
 Laura Hernández Niella
