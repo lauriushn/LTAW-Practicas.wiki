@@ -1,4 +1,4 @@
-[Mi Práctica 2 de LTAW](https://github.com/lauriushn/LTAW-Practicas/blob/main/P0/server.png)
+![](https://github.com/lauriushn/LTAW-Practicas/blob/main/P0/server.png)
 #ÍNDICE
 
 Mejoras: 
