@@ -6,13 +6,14 @@ info
 info
 
 # MANUAL DE USUARIO
-infor
+info
 
 # MEJORAS
-Mejoras: 
-* javascript para añadir carrito (botón carrito)
-* Cerrar sesión
-* password para iniciar sesión => añadir password en tienda.json
+Como mejoras para esta práctica:
+   * He añadio javascript al botón del carritp (para que al pulsarlo cambie de color y se mueva).
+   * He añadido un botón para cerrar sesión.
+   * He añadido que para el login pida también contraseña.
+   * He añadido en tienda.json la contraseña de cada usuario.
 
 # AUTOR
 Laura Hernández Niella
