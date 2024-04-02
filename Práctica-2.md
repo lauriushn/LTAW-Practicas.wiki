@@ -15,6 +15,7 @@ Como mejoras para esta práctica:
    * He añadido que para el login pida también contraseña.
    * He añadido en tienda.json la contraseña de cada usuario.
    * He añadido estilo ("css") al formulario del login.
+   * He añadido en el login un botón con el icono de un ojo para mostrar/ocultar la contraseña (con su javascript conrrespondiente).
 
 # AUTOR
 Laura Hernández Niella
