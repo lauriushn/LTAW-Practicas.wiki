@@ -14,6 +14,7 @@ Como mejoras para esta práctica:
    * He añadido un botón para cerrar sesión.
    * He añadido que para el login pida también contraseña.
    * He añadido en tienda.json la contraseña de cada usuario.
+   * He añadido estilo ("css") al formulario del login.
 
 # AUTOR
 Laura Hernández Niella
