@@ -30,7 +30,9 @@ Si accedemos a la página de cada producto, veremos que tenemos disponibles dist
 
 
 # MANUAL DE USUARIO
-info
+Los pasos a seguir para poder conectarse a nuestra tienda online y poder navegar por ella son:
+1. Asegurarse de tener nodejs instalado en tu pc. 
+2. En caso de no tenerlo instalado, [instalar Nodejs](https://nodejs.org/es/download)
 
 # MEJORAS
 Como mejoras para esta práctica hemos añadido estilo ("css") tanto a nuestra página principal como a cada página de cada producto. Además de que le hemos dado algo de dinamismo a las páginas específicas de cada producto añadiendo fichero de javascript para cada uno de los tres, permitiendo que se amplien las imágenes de los distintos modelos al seleccionarlas.
