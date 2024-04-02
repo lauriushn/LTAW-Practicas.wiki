@@ -33,10 +33,22 @@ Si accedemos a la página de cada producto, veremos que tenemos disponibles dist
 Los pasos a seguir para poder conectarse a nuestra tienda online y poder navegar por ella son:
 1. Asegurarse de tener nodejs instalado en tu pc. 
 2. En caso de no tenerlo instalado, [instalar Nodejs](https://nodejs.org/es/download).
+3. Abrir el termial (por ejemplo en Visual Studio Code) y escribir en la líneas de comandos: *node tienda.js*.
+4. Abrir el navegador (por ejemplo el Firefox).
+5. En la url, introducir: localhost:9090
+6. Ahora ya estaremos dentro de la tienda, donde podremos ver 3 productos:
+   * Nike Shox
+   * Adidas Superstar
+   * Puma 180
+7. Haciendo click sobre la imagen del producto deseado nos derivará a su página correspondiente.
+8. Dentro de la página de un producto podremos:
+   * Seleccionar el modelo (pinchando en la imagen).
+   * Seleccionar la talla deseada (si está disponible).
+   * Volver a la página principal pulsando el botón.
 
 
 # MEJORAS
-Como mejoras para esta práctica hemos añadido estilo ("css") tanto a nuestra página principal como a cada página de cada producto. Además de que le hemos dado algo de dinamismo a las páginas específicas de cada producto añadiendo fichero de javascript para cada uno de los tres, permitiendo que se amplien las imágenes de los distintos modelos al seleccionarlas.
+Como mejoras para esta práctica hemos añadido estilo ("css") tanto a nuestra página principal como a cada página de cada producto. Además de que le hemos dado algo de dinamismo a las páginas específicas de cada producto añadiendo fichero de javascript para cada uno de los tres, permitiendo que se amplien las imágenes de los distintos modelos al seleccionarlas. Además he añadido un selector de tallas para cada producto.
 
 # AUTOR
 Laura Hernández Niella
