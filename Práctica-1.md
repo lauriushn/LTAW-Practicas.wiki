@@ -18,8 +18,7 @@ En cuanto a la estructura de nuestro servidor web:
 2. Declaramos constantes como el puerto, página principal ("*index.html*"), página de error, etc.
 3. Creamos el servidor.
 4. Trata de leer un recurso, en caso de que se disponga de ese recurso, se enviara dicho fichero o archivo al cliente, de lo contrario se enviará la página de error.
-5. 
-
+5. Ponemos a escuchar el servidor en nuestro puerto (9090).
 
 
 ## Front-End
