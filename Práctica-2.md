@@ -16,6 +16,7 @@ Como mejoras para esta práctica:
    * He añadido en tienda.json la contraseña de cada usuario.
    * He añadido estilo ("css") al formulario del login.
    * He añadido en el login un botón con el icono de un ojo para mostrar/ocultar la contraseña (con su javascript correspondiente).
+   * He añadido un botón para eliminar el contenido del carrito.
 
 # AUTOR
 Laura Hernández Niella
