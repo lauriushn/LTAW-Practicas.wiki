@@ -36,7 +36,7 @@ Los pasos a seguir para poder conectarse a nuestra tienda online y poder navegar
 2. En caso de no tenerlo instalado, [instalar Nodejs](https://nodejs.org/es/download).
 3. Abrir el termial (por ejemplo en Visual Studio Code) y escribir en la línea de comandos: *node tienda.js*.
 4. Abrir el navegador (por ejemplo el Firefox).
-5. En la url, introducir: localhost:9090
+5. En la url, introducir: *localhost:9090*.
 6. Ahora ya estaremos dentro de la tienda, donde podremos ver 3 productos:
    * Nike Shox
    * Adidas Superstar
