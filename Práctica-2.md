@@ -4,6 +4,18 @@ info
 
 # DOCUMENTACIÓN TÉCNICA
 ## Servidor Web
+Para la realización de nuestro servidor web, hemos utilizado nodejs. Nuestro servidor es "tienda.js". Sirve para gestionar mi tienda online, utilizando el protocolo HTTP. Recibe solicitudes de nuestro clientes y proporciona las respuestas necesarias, sirviendo recursos HTML, CSS, imágenes, etc.
+
+Nuestro servidor escucha en el puerto 9090, maneja las solicitudes de los recursos y proporciona respuestas según las solicitudes recibidas, además de una página de error ("error.html").
+
+En cuanto a la estructura de nuestro servidor web:
+
+    Importamos los módulos necesarios (url, http y fs).
+    Declaramos constantes como el puerto, página principal ("index.html"), página de error, etc.
+    Creamos el servidor.
+    Trata de leer un recurso, en caso de que se disponga de ese recurso, se enviara dicho fichero o archivo al cliente, de lo contrario se enviará la página de error.
+    Ponemos a escuchar el servidor en nuestro puerto (9090).
+
 
 
 # MANUAL DE USUARIO
