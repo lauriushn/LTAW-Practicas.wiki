@@ -15,6 +15,12 @@ En cuanto a la estructura de nuestro servidor web:
    4. Trata de leer un recurso, en caso de que se disponga de ese recurso, se enviara dicho fichero o archivo al cliente, de lo contrario se enviará la página de error.
    5. Ponemos a escuchar el servidor en nuestro puerto (9090).
 
+## Front-End
+Hemos creado para nuestro Navegador web, una tienda de zapatillas deportivas, llamada Sneaker Heaven, utilizada en la práctica 1. Se corresponde al archivo denominado "index.html". Nuestra página cuenta de un fichero externo "index.css" que es el que aporta estilo a nuestra página principal de la tienda.
+
+En nuestra página principal tenemos las opciones , mediante botones, de Iniciar y Cerrar Sesión y los Botones de Ver y Eliminar el carrito. Por otro lado, podemos hacer búsquedas de los productos. Dentro de nuestra tienda online podemos elegir entre distintos productos, cada uno con su página correspondiente (p.ej: "producto1.html", "producto1.css" y "producto1.js").
+
+Si accedemos a la página de cada producto, veremos que tenemos disponibles distintos modelos (colores) además de una descripción del producto, disponibilidad de tallas y el precio correspondiente, el botón de añadir al carrito (con el icono de un carrito) y además la opción de volver a la página principal.
 
 # MANUAL DE USUARIO
 info
