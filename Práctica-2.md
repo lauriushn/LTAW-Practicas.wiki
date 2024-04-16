@@ -48,6 +48,8 @@ Los pasos a seguir para poder conectarse a nuestra tienda online y poder navegar
    17. Si pulsamos el Botón Eliminar carrito, se eliminarán todos los productos que había en el carrito.
    18. Nuestra página también cuenta con una barra de búsquedas, debajo del título de la página, en ella si por ejemplo buscamos alguno de los productos disponibles en la tienda, abajo de la barra aparecerán los resultados. Si pinchamos sobre el resultado, nos llevará directamente a la página correspondiente del prodcuto.
 
+* Faltaría por implementar la función de realizar la compra!
+
 
 # MEJORAS
 Como mejoras para esta práctica:
