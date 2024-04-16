@@ -9,6 +9,12 @@ Para la realización de nuestro servidor web, hemos utilizado nodejs. Nuestro se
 Nuestro servidor escucha en el puerto 9090, maneja las solicitudes de los recursos y proporciona respuestas según las solicitudes recibidas, además de una página de error ("error.html").
 
 En cuanto a la estructura de nuestro servidor web:
+   1. Importamos los módulos necesarios (url, http y fs).
+   2. Declaramos constantes como el puerto, página principal ("*index.html*"), página de error, etc.
+   3. Creamos el servidor.
+   4. Trata de leer un recurso, en caso de que se disponga de ese recurso, se enviara dicho fichero o archivo al cliente, de lo contrario se enviará la página de error.
+   5. Ponemos a escuchar el servidor en nuestro puerto (9090).
+
 
 # MANUAL DE USUARIO
 info
