@@ -29,7 +29,24 @@ Los pasos a seguir para poder conectarse a nuestra tienda online y poder navegar
    3. Abrir el terminal (por ejemplo, en Visual Studio Code) y escribir en la línea de comandos: *node tienda.js*.
    4. Abrir el navegador (por ejemplo, Firefox).
    5. En la url, introducir: *localhost:9090*.
-
+   6. Ahora ya estaremos dentro de la tienda, donde podremos ver 3 productos:
+      * Nike Shox
+      * Adidas SuperStar.
+      * Puma 180.
+   7. Pulsando el botón *Iniciar Sesion* nos enviará a una página para rellenar el formulario de Inicio de Sesion. Este le rellenaremos de la siguiente forma:
+      * Nombre de Usuario: *marthius*
+      * Contraseña: *marta*
+   8. Si pulsamos el botón del ojo, podremos Mostrar u Ocultar la contraseña.
+   9. Si todo se ha introducido correctamente, al darle al Botón Iniciar Sesión, nos aparecerá un mensaje de Bienvenida con un enlace de regreso a nuestra tienda. En caso de haber introducido algo erróneamente, nos aparecerá un mensaje de error, con la opción de volver al formulario.
+   10. En la página del formulario, tenemos también un botón para volver a la Página Principal de nuestra tienda.
+   11. Si hemos iniciado sesión correctamente, al regresar a la página principal veremos que encima de los botones de Iniciar Sesión y Cerrar Sesión nos aparecerá un mensaje también de Bienvenida (Pulsando el Botón de Cerrar Sesión, saldríamos de la cuenta).
+   12. Ahora estamos listos para realizar compras.
+   13. Si pulsamos sobre la imagen de alguno de los productos, nos derivará a la página de dicho producto.
+   14. Dentro de la página específica de un producto, tendremos varios modelos, tallas, una descripción, precio, un botón para añadir el producto a nuestro carrito y por último, un botón para regresar a la página principal.
+   15. Si pulsamos en añadir al carrito (el botón con el icono de un carrito), nos aparecerá un mensaje de que el producto ha sido añadido.
+   16. Si regresamos a la página principal, si pulsamos el botón de Ver carrito, nos aparecerá un mensaje con los productos que tenemos añadidos (ten en cuenta que por defecto el usuario que se le indicaba tiene las Puma-180 agregadas).
+   17. Si pulsamos el Botón Eliminar carrito, se eliminarán todos los productos que había en el carrito.
+   18. Nuestra página también cuenta con una barra de búsquedas, debajo del título de la página, en ella si por ejemplo buscamos alguno de los productos disponibles en la tienda, abajo de la barra aparecerán los resultados. Si pinchamos sobre el resultado, nos llevará directamente a la página correspondiente del prodcuto.
 
 
 # MEJORAS
