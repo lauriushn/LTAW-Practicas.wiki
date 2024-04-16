@@ -6,7 +6,7 @@
 * [Manual de usuario](#manual-de-usuario)
 * [Mejoras](#mejoras)
 * [Autor](#autor)
-* [Licencias]}(#licencias)
+* [Licencias](#licencias)
 
 # DOCUMENTACIÓN TÉCNICA
 ## Servidor Web
