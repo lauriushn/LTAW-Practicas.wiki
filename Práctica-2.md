@@ -27,7 +27,9 @@ Los pasos a seguir para poder conectarse a nuestra tienda online y poder navegar
    1. Asegurarse de tener nodejs instalado en tu pc.
    2. En caso de no tenerlo instalado, [Instalar Nodejs](https://nodejs.org/es/download).
    3. Abrir el terminal (por ejemplo, en Visual Studio Code) y escribir en la línea de comandos: *node tienda.js*.
-   4. 
+   4. Abrir el navegador (por ejemplo, Firefox).
+   5. En la url, introducir: *localhost:9090*.
+
 
 
 # MEJORAS
