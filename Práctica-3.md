@@ -25,7 +25,7 @@ En cuanto a la estructura del servidor web:
 Nuestro servidor dará la bienvenida al usuario una vez que entre al chat además de mostrarle el participante que se haya icorporado después de su llegada. Por otro lado, cuando un usuario se desconecte del chat también informará al resto de usuarios.
 
 ## Cliente
-Para esta práctica hemos introducido el fichero "*client.js", donde se obtienen los elementos de la interfaz, como es el nombre de usuario, los mensajes que manda, etc. 
+Para esta práctica hemos introducido el fichero "*client.js*", donde se obtienen los elementos de la interfaz, como es el nombre de usuario, los mensajes que manda, etc. 
 
 ## Front-End
 Hemos creado nuestro Navegador Web, "*index.html*", un **chat en vivo** online. En primer lugar nos obligará a **introducir un Nickname** y después se nos mostrará la página con nuestro chat en vivo. Aquí podremos chatear con el resto de usuarios conectados.
