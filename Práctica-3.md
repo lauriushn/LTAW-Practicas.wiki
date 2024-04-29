@@ -10,9 +10,10 @@
 
 
 # DOCUMENTACIÓN TÉCNICA
-
-
 ## Servidor Web
+Para la realización de nuestro servidor web, hemos utilizado nodejs. Nuestro servidor es "*server.js*"
+
+
 
 ## Front-End
 
