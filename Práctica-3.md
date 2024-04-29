@@ -2,6 +2,7 @@
 # ÍNDICE
 * [Documentación técnica](#documentación-técnica)
    * [Servidor Web](#servidor-web)
+   * [Cliente](#cliente)
    * [Front-End](#front-end)
 * [Manual de usuario](#manual-de-usuario)
 * [Mejoras](#mejoras)
@@ -13,10 +14,20 @@
 ## Servidor Web
 Para la realización de nuestro servidor web, hemos utilizado nodejs. Nuestro servidor es "*server.js*" que escucha en el puerto 9090, al igual que en el resto de las prácticas. Sirve para gestionar nuestro **Chat en vivo** online, utilizando el protocolo HTTP. Recibe las solicitudes de nuestros clientes y proporciona las respuestas necesarias, sirviendonos de los recursos HTML, CSS, imágenes, etc.
 
+Si el recurso solicitado por el cliente es erróneo, es decir, no se encuentra disponible, nos mostrará una página de error.
 
+En cuanto a la estructura del servidor web:
+1. Importamos los módulos necesarios (http, socket.io, express, path y colors).
+2. Declaramos las constantes necesarias, como es por ejemplo el puerto.
+3. Creamos el servidor.
+4. Ponemos a escuchar el servidor en el puerto 9090.
 
+Nuestro servidor dará la bienvenida al usuario una vez que entre al chat además de mostrarle el participante que se haya icorporado después de su llegada. Por otro lado, cuando un usuario se desconecte del chat también informará al resto de usuarios.
+
+## Cliente
 
 ## Front-End
+
 
 
 # MANUAL DE USUARIO
