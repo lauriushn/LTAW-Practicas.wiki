@@ -64,7 +64,7 @@ Como mejoras para esta práctica:
 * Permitir que el usuario tenga nicknames.
 * He añadido estilo a la página con css.
 * Mostrar los usuarios que hay disponibles o en línea.
-* He añadido barras en los display de usuarios en línea y de los mensajes, para poder subir y bajar cuando haya intercambiados muchos mensajes. A partir de 6 usuarios nos aparecerá la barra deslizadora en los usuarios en línea.
+* He añadido barras en los display de usuarios en línea y de los mensajes, para poder subir y bajar cuando se hayan intercambiado muchos mensajes. A partir de 6 usuarios nos aparecerá la barra deslizadora en los usuarios en línea.
 
 # AUTOR
 Laura Hernández Niella
