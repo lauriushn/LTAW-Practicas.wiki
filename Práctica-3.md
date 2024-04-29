@@ -39,16 +39,32 @@ Consta de:
 # MANUAL DE USUARIO
 1. Asegurarse de tener nodejs instalado en tu pc.
 2. En caso de no tenerlo instalado, [Instalar Nodejs](https://nodejs.org/en/download).
-3. Abrir el terminal (por ejemplo, en Visual Studio Code) y escribir en la línea de comandos: *node server.js*.
+3. Abrir el terminal (por ejemplo, en Visual Studio Code) y escribir en la línea de comandos: *node server.js*. Tenga en cuenta que para ello debe haberse descargado los ficheros de la práctica correspondiente.
 4. Abrir el navegador (por ejemplo, Firefox).
 5. En la url, introducir: *localhost:9090*.
-6. 
+6. Nos aparecerá un mensaje para introducir tu nickname (apodo).
+7. Una vez introducido nuestro nickname, nos aparecerá la página del chat.
+8. En ella encontraremos una barra donde podremos escribir los mensajes que deseemos enviar.
+9. Un display o recuadro donde nos aparecen los mensajes que enviemos o envíen el resto de usuarios, así como los mensajes de Bienvenida, mensajes avisando que otro usuario se ha conectado al chat o mensajes de desconexión de otros usuarios.
+10. También tendremos a la izquierda una zona donde nos aparecerán los usuarios conectados, incluyendonos a nosotros mismos.
+11. En la barra donde escribimos los mensajes podemos introducir el comando: */help* que nos mostrará el total de comandos disponibles, que podemos utilizar. Estos no serán mensajes visibles para el resto de usuarios. 
+
+
+En caso de que nosotros mismo queramos probar la interación de varios usuarios sin necesidad de que se conecte ningún otro al chat, podemos:
+1. Abrir otra ventana en el navegador.
+2. En la url introducir de nuevo: *localhost:9090*.
+3. Introducir el apodo que se nos pide.
+4. Utilizar el chat en vivo, de esta forma podremos abrir tantas ventanas como se quiera y mandar mensajes, para poder probar dicha interacción.
 
 
 # MEJORAS
-
-A partir de 6 usuarios en línea nos aparece la barra deslizadora para ver a todos los participantes.
-
+Como mejoras para esta práctica:
+* He añadido el mensaje de: *Nickname está escribiendo...* para cuando un usuario empiece a escribir y que desaparecerá cuando dicha acción deje de ocurrir, ya sea porque ha enviado el mensaje o lo ha borrado.
+* Incluir sonidos cuando se mandan mensajes.
+* Permitir que el usuario tenga nicknames.
+* He añadido estilo a la página con css.
+* Mostrar los usuarios que hay disponibles o en línea.
+* He añadido barras en los display de usuarios en línea y de los mensajes, para poder subir y bajar cuando haya intercambiados muchos mensajes. A partir de 6 usuarios nos aparecerá la barra deslizadora en los usuarios en línea.
 
 # AUTOR
 Laura Hernández Niella
