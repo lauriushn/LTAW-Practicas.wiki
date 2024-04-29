@@ -11,7 +11,7 @@
 
 # DOCUMENTACIÓN TÉCNICA
 ## Servidor Web
-Para la realización de nuestro servidor web, hemos utilizado nodejs. Nuestro servidor es "*server.js*"
+Para la realización de nuestro servidor web, hemos utilizado nodejs. Nuestro servidor es "*server.js*" que escucha en el puerto 9090, al igual que en el resto de las prácticas. Sirve para gestionar nuestro **Chat en vivo**.
 
 
 
