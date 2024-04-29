@@ -37,6 +37,9 @@ Consta de:
 
 
 # MANUAL DE USUARIO
+1. Asegurarse de tener nodejs instalado en tu pc.
+2. En caso de no tenerlo instalado, [Instalar Nodejs](https://nodejs.org/en/download)
+
 
 # MEJORAS
 
