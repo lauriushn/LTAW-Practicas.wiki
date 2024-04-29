@@ -38,7 +38,11 @@ Consta de:
 
 # MANUAL DE USUARIO
 1. Asegurarse de tener nodejs instalado en tu pc.
-2. En caso de no tenerlo instalado, [Instalar Nodejs](https://nodejs.org/en/download)
+2. En caso de no tenerlo instalado, [Instalar Nodejs](https://nodejs.org/en/download).
+3. Abrir el terminal (por ejemplo, en Visual Studio Code) y escribir en la línea de comandos: *node server.js*.
+4. Abrir el navegador (por ejemplo, Firefox).
+5. En la url, introducir: *localhost:9090*.
+6. 
 
 
 # MEJORAS
