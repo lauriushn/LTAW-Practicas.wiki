@@ -7,6 +7,7 @@
 * [Licencias](#licencias)
 
 # DOCUMENTACIÓN TÉCNICA
+Para esta práctica, hemos convertido nuestro chat de la práctica anterior en una aplicación nativa con **Electron**.
 
 # MANUAL DE USUARIO
 
