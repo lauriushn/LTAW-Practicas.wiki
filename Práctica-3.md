@@ -43,17 +43,15 @@ Consta de:
    * npm i express
    * npm i colors
    * npm i socket.io
-Después, en el terminal (por ejemplo, en Visual Studio Code) escribimos en la línea de comandos: *node server.js*. 
-
-Tenga en cuenta que para ello debe haberse descargado los ficheros de mi práctica correspondiente!
-4. Abrir el navegador (por ejemplo, Firefox).
-5. En la url, introducir: *localhost:9090*.
-6. Nos aparecerá un mensaje para introducir tu nickname (apodo).
-7. Una vez introducido nuestro nickname, nos aparecerá la página del chat.
-8. En ella encontraremos una barra donde podremos escribir los mensajes que deseemos enviar.
-9. Un display o recuadro donde nos aparecen los mensajes que enviemos o envíen el resto de usuarios, así como los mensajes de Bienvenida, mensajes avisando que otro usuario se ha conectado al chat o mensajes de desconexión de otros usuarios.
-10. También tendremos a la izquierda una zona donde nos aparecerán los usuarios conectados, incluyendonos a nosotros mismos.
-11. En la barra donde escribimos los mensajes podemos introducir el comando: */help* que nos mostrará el total de comandos disponibles, que podemos utilizar. Estos no serán mensajes visibles para el resto de usuarios. 
+4. Después, en el terminal (por ejemplo, en Visual Studio Code) escribimos en la línea de comandos: *node server.js*. Tenga en cuenta que para ello debe haberse descargado los ficheros de mi práctica correspondiente!
+5. Abrir el navegador (por ejemplo, Firefox).
+6. En la url, introducir: *localhost:9090*.
+7. Nos aparecerá un mensaje para introducir tu nickname (apodo).
+8. Una vez introducido nuestro nickname, nos aparecerá la página del chat.
+9. En ella encontraremos una barra donde podremos escribir los mensajes que deseemos enviar.
+10. Un display o recuadro donde nos aparecen los mensajes que enviemos o envíen el resto de usuarios, así como los mensajes de Bienvenida, mensajes avisando que otro usuario se ha conectado al chat o mensajes de desconexión de otros usuarios.
+11. También tendremos a la izquierda una zona donde nos aparecerán los usuarios conectados, incluyendonos a nosotros mismos.
+12. En la barra donde escribimos los mensajes podemos introducir el comando: */help* que nos mostrará el total de comandos disponibles, que podemos utilizar. Estos no serán mensajes visibles para el resto de usuarios. 
 
 
 En caso de que nosotros mismo queramos probar la interación de varios usuarios sin necesidad de que se conecte ningún otro al chat, podemos:
