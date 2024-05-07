@@ -45,7 +45,7 @@ Consta de:
    * npm i socket.io
 Después, en el terminal (por ejemplo, en Visual Studio Code) escribimos en la línea de comandos: *node server.js*. 
 
-!Tenga en cuenta que para ello debe haberse descargado los ficheros de mi práctica correspondiente!
+Tenga en cuenta que para ello debe haberse descargado los ficheros de mi práctica correspondiente!
 4. Abrir el navegador (por ejemplo, Firefox).
 5. En la url, introducir: *localhost:9090*.
 6. Nos aparecerá un mensaje para introducir tu nickname (apodo).
