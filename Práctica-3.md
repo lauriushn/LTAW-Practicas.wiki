@@ -39,7 +39,13 @@ Consta de:
 # MANUAL DE USUARIO
 1. Asegurarse de tener nodejs instalado en tu pc.
 2. En caso de no tenerlo instalado, [Instalar Nodejs](https://nodejs.org/en/download).
-3. Abrir el terminal (por ejemplo, en Visual Studio Code) y escribir en la línea de comandos: *node server.js*. Tenga en cuenta que para ello debe haberse descargado los ficheros de la práctica correspondiente.
+3. Primero debemos tener instalados los siguientes paquetes:
+   * npm i express
+   * npm i colors
+   * npm i socket.io
+Después, en el terminal (por ejemplo, en Visual Studio Code) escribimos en la línea de comandos: *node server.js*. 
+
+!Tenga en cuenta que para ello debe haberse descargado los ficheros de mi práctica correspondiente!
 4. Abrir el navegador (por ejemplo, Firefox).
 5. En la url, introducir: *localhost:9090*.
 6. Nos aparecerá un mensaje para introducir tu nickname (apodo).
