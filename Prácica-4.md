@@ -32,7 +32,7 @@ En cuanto al resto de funcionamiento del chat, está explicado en la Práctica 3
 
 # MEJORAS
 Como mejoras para esta práctica:
-*Arquitectura
+* Arquitectura
 * Máquina
 * Directorio
 
