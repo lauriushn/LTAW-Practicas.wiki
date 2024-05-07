@@ -30,10 +30,11 @@ El servidor tiene una interfaz gráfica donde se mostrará:
 En cuanto al resto de funcionamiento del chat, está explicado en la Práctica 3.
 
 
-
-
-
 # MEJORAS
+Como mejoras para esta práctica:
+*Arquitectura
+* Máquina
+* Directorio
 
 
 # AUTOR
